@@ -1,0 +1,9 @@
+# Add your project dependencies here
+# Add your project dependencies here
+tensorflow
+pandas
+numpy
+yfinance
+scikit-learn
+matplotlib
+darts
